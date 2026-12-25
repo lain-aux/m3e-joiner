@@ -36,8 +36,14 @@ Android 12+ with the app's own palette as the fallback. Dark and light both work
 
 The APK lands in `app/build/outputs/apk/debug/app-debug.apk`.
 
-- `compileSdk` / `targetSdk` 36, `minSdk` 26.
-- Kotlin 2.2.21, Compose BOM 2026.12.00, Material3 1.5.0, AGP 8.13.2, Gradle 8.14.3.
+- `compileSdk` / `targetSdk` 37, `minSdk` 26.
+- AGP 9.5.3, Gradle 9.9.4, Kotlin 2.2.21 (AGP 9 has built-in Kotlin support, so the
+  `org.jetbrains.kotlin.android` plugin is not applied), Compose BOM 2026.09.00 (Compose 1.12.1),
+  Material3 1.5.0.
+- Two version constraints worth knowing: the expressive API (`MaterialExpressiveTheme`,
+  `MotionScheme`, `ButtonDefaults.shapes()`) is `internal` in Material3 1.4.0 and public in 1.5.0,
+  and Material3 1.5.0 needs AGP 9.1 or newer. Compose 1.13.1 needs compileSdk 37.1, which is why
+  the BOM is 2026.09.00 and Material3 is pinned to 1.5.0 on top of it.
 
 ## Layout
 
