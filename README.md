@@ -51,3 +51,10 @@ app/src/main/java/com/auroxion/m3e/joiner/
   ui/JoinerScreen.kt     the screen: empty state, part rows, progress, dialogs
   ui/Theme.kt            MaterialExpressiveTheme, colours, shapes
 ```
+
+## Where this repository comes from
+
+Copied from `auroxion/ZygOS-Droidspaces` at commit `105481b`, where this app lived in
+`m3e-joiner/`. Here it is the repository root, and `.github/workflows/m3e-joiner.yml` builds
+the debug APK on every push and publishes it as the `m3e-joiner-v1.0` release asset. The file
+history carried over from that repository.
